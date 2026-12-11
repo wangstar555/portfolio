@@ -9,6 +9,7 @@
         body {
             font-family: 'Twinkle Star', serif;
             font-size: 20px;
+            font-style: italic;
             color: #ffffff;
             margin: 16px;
             background-color: #19031e;
@@ -27,6 +28,12 @@
             color: #ffffff;
         }
 
+        .emoji {
+            font-style: normal;
+            font-size: 1em;
+            vertical-align: middle;
+        }
+        
         .gallery {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
@@ -264,7 +271,7 @@
     <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
 
     <div id="page-home" class="page">
-        <h1>&#9734; Portfolio &#9734;</h1>
+        <h1>Photo &#9734; SW</h1>
 
         <div class="gallery">
             <img src="images/bubbles.jpg" loading="lazy">
@@ -297,21 +304,18 @@
     </div>
 
     <section id="page-video" class="page active" aria-label="Videobook">
-        <h1>Serena's Videobook &#9734;</h1>
+        <h1>Video &#9734; SW</h1>
         <div class="video-gallery">
             <button type="button" class="video-card" data-youtube-id="-2LuPw7J2IY">
                 <img src="posters/slow.png" loading="lazy">
-                <span class="play-icon" aria-hidden="true"></span>
             </button>
 
             <button type="button" class="video-card" data-youtube-id="zfWyb6IMLhw">
                 <img src="posters/pier.png" loading="lazy">
-                <span class="play-icon" aria-hidden="true"></span>
             </button>
         
             <button type="button" class="video-card" data-youtube-id="2drPUpO_mxw">
                 <img src="posters/birdy.png" loading="lazy">
-                <span class="play-icon" aria-hidden="true"></span>
             </button>
             
             <video
